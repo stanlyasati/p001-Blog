@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply min-h-screen flex flex-col;
+    font-family: "Josefin Sans", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  .alice {
+    font-family: "Alice", serif;
+  }
+  span {
+    font: inherit;
+  }
+  .show {
+    display: flex;
+  }
+  .hide {
+    display: none;
+  }
+}
+
+@layer components {
+  .site-layout {
+    @apply w-full min-h-screen flex flex-col;
+  }
+
+  /* header */
+  .header {
+    @apply fixed top-0 left-0 w-full z-50 bg-slate-800 text-white py-4 px-8 flex justify-between items-center;
+  }
+  .header__nav ul {
+    @apply flex gap-4;
+  }
+  .material-symbols-outlined {
+    vertical-align: middle;
+  }
+
+  /* main */
+  .main {
+    @apply pt-20 w-[80%] mx-auto flex-1;
+  }
+
+  /* footer */
+  .footer {
+    @apply w-full mt-auto bg-slate-950 text-slate-400 py-8 px-6;
+  }
+
+  .footer__container {
+    @apply w-full max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4;
+  }
+
+  .footer__logo {
+    @apply text-xl font-bold text-white tracking-tight;
+  }
+
+  .footer__logo span {
+    @apply text-blue-500;
+  }
+
+  .footer__copyright {
+    @apply text-sm text-center;
+  }
+
+  .footer__nav {
+    @apply flex gap-5 text-sm;
+  }
+
+  .footer__nav a {
+    @apply hover:text-white transition;
+  }
+}
